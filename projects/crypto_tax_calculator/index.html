@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Crypto Tax Calculator – Vente</title>
+  <style>
+    body {font-family:Arial,sans-serif;margin:2rem;background:#f8f8f8;}
+    .container{max-width:600px;margin:auto;background:white;padding:2rem;border-radius:8px;box-shadow:0 2px 4px rgba(0,0,0,.1);}
+    h1{margin-top:0;}
+    .btc-address{font-weight:bold;color:#333;}
+    .price{font-size:1.5rem;margin:1rem 0;}
+    .download{display:inline-block;margin-top:1rem;padding:.5rem 1rem;background:#007bff;color:white;text-decoration:none;border-radius:4px;}
+    .download:hover{background:#0056b3;}
+    .qr{margin-top:1rem;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Crypto Tax Calculator</h1>
+    <p>Calculez vos taxes sur les opérations Bitcoin en quelques clics.</p>
+    <p class="price">Prix : <strong>0,001 BTC (≈ 35 $)</strong></p>
+    <p>Adresse de réception BTC : <span class="btc-address">39AW1Zdgk3yj85d9YWxL27b2ufja3pe5PF</span></p>
+    <p>Envoyez le montant exact (0,001 BTC + quelques satoshis aléatoires) à l'adresse ci‑dessus. Une fois la transaction confirmée, téléchargez votre outil ci‑dessous.</p>
+    <p>Pour votre donation, utilisez ce montant unique : <strong><span id="unique-amount">0.001000</span> BTC</strong>.<br>
+       <button onclick="copyAmount()">Copier montant</button></p>
+    <div class="qr"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZoAAAGaAQAAAAAefbjOAAADEU" alt="QR Code Bitcoin" width="200"></div>
+    <a href="../crypto_tax_calculator.zip" class="download">Télécharger l’outil</a>
+  </div>
+  <script src="donation_button.js"></script>
+</body>
+</html>
